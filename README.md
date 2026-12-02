@@ -1,4 +1,4 @@
 # first-repo
-my first repository
+my first repository.
 <br>
-new to github
+new to github.
